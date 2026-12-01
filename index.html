@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Spare</title>
+<meta name="description" content="Spare is a real estate development practice based in San Francisco, working on infill residential and mixed-use projects along the West Coast.">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#F4F1EA">
+<link rel="canonical" href="https://sparepractice.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spare">
+<meta property="og:title" content="Spare">
+<meta property="og:description" content="Spare is a real estate development practice.">
+<meta property="og:url" content="https://sparepractice.com/">
+<meta property="og:image" content="https://sparepractice.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Spare is a real estate development practice.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Spare",
+  "url": "https://sparepractice.com/",
+  "logo": "https://sparepractice.com/icon-512.png",
+  "description": "A real estate development practice based in San Francisco, working on infill residential and mixed-use projects along the West Coast.",
+  "email": "hello@sparepractice.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "San Francisco", "addressRegion": "CA", "addressCountry": "US" },
+  "sameAs": ["https://www.linkedin.com/company/sparedevelopment"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #F4F1EA;
+    --ink: #1F2A22;
+    --forest: #1F3A2B;
+    --soft: #55625A;
+    --rule: rgba(31, 42, 34, 0.18);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--paper); color: var(--ink); }
+  body {
+    font-family: 'EB Garamond', Georgia, 'Times New Roman', serif;
+    font-size: 19px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection { background: #DCE3D6; }
+  a { color: inherit; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+  a:hover { opacity: 0.7; }
+  a:focus-visible { outline: 1px solid var(--forest); outline-offset: 4px; }
+
+  /* One file, four pages. An inner page shows when its link is chosen;
+     the home page shows otherwise. Works without JavaScript. */
+  .page { min-height: 100vh; min-height: 100dvh; }
+  .inner { display: none; }
+  .inner:target { display: block; }
+  .inner:target ~ .home { display: none; }
+
+  .wrap {
+    max-width: 1240px;
+    min-height: 100vh;
+    min-height: 100dvh;
+    margin: 0 auto;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px 40px;
+  }
+  .logo { display: flex; align-items: baseline; gap: 10px; text-decoration: none; }
+  .logo svg { flex: none; }
+  .logo span { font-size: 30px; line-height: 1; }
+  nav { display: flex; flex-wrap: wrap; gap: 4px 28px; }
+  nav a { text-decoration: none; padding: 10px 0; }
+  nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.32em; }
+
+  .content { flex: 1; display: flex; flex-direction: column; }
+  .home .content { justify-content: center; align-items: center; text-align: center; padding: 64px 0; }
+  h1 {
+    margin: 0;
+    max-width: 900px;
+    font-weight: 400;
+    font-size: clamp(38px, 4.4vw, 64px);
+    line-height: 1.06;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  .inner .content { justify-content: center; padding: 64px 0; }
+  .text {
+    max-width: 640px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    font-size: clamp(22px, 2vw, 26px);
+    line-height: 1.4;
+  }
+  .text p { margin: 0; }
+  .quiet { color: var(--soft); }
+
+  footer {
+    padding: 24px 0 8px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 24px;
+    font-size: 15px;
+    color: var(--soft);
+  }
+  .place { font-style: italic; }
+</style>
+</head>
+<body>
+<main>
+
+<!-- ABOUT -->
+<section class="page inner" id="about" aria-label="About">
+  <div class="wrap">
+    <header>
+      <a class="logo" href="#" aria-label="Spare, home">
+        <svg aria-hidden="true" width="16" height="22" viewBox="0 0 48 66"><path d="M8 66 L8 24 A16 16 0 0 1 40 24 L40 66" fill="none" stroke="#1F3A2B" stroke-width="7"/></svg>
+        <span>Spare</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#about" aria-current="page">About</a>
+        <a href="#investors">Investors</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <div class="content">
+      <div class="text">
+        <p>Spare is a real estate development practice based in San Francisco. It works on infill residential and mixed-use projects along the West Coast, as both an advisor and an investor.</p>
+        <p>Recent state laws make room for more homes in existing neighborhoods. Spare helps put that room to use.</p>
+      </div>
+    </div>
+    <footer>
+      <span class="place">San Francisco, California</span>
+      <span>&copy; 2026 Spare</span>
+    </footer>
+  </div>
+</section>
+
+<!-- INVESTORS -->
+<section class="page inner" id="investors" aria-label="Investors">
+  <div class="wrap">
+    <header>
+      <a class="logo" href="#" aria-label="Spare, home">
+        <svg aria-hidden="true" width="16" height="22" viewBox="0 0 48 66"><path d="M8 66 L8 24 A16 16 0 0 1 40 24 L40 66" fill="none" stroke="#1F3A2B" stroke-width="7"/></svg>
+        <span>Spare</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#investors" aria-current="page">Investors</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <div class="content">
+      <div class="text">
+        <p>For investor inquiries, please write to <a href="mailto:investors@sparepractice.com">investors@sparepractice.com</a>.</p>
+      </div>
+    </div>
+    <footer>
+      <span class="place">San Francisco, California</span>
+      <span>&copy; 2026 Spare</span>
+    </footer>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="page inner" id="contact" aria-label="Contact">
+  <div class="wrap">
+    <header>
+      <a class="logo" href="#" aria-label="Spare, home">
+        <svg aria-hidden="true" width="16" height="22" viewBox="0 0 48 66"><path d="M8 66 L8 24 A16 16 0 0 1 40 24 L40 66" fill="none" stroke="#1F3A2B" stroke-width="7"/></svg>
+        <span>Spare</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#investors">Investors</a>
+        <a href="#contact" aria-current="page">Contact</a>
+      </nav>
+    </header>
+    <div class="content">
+      <div class="text">
+        <p><a href="mailto:hello@sparepractice.com">hello@sparepractice.com</a></p>
+        <p class="quiet"><a href="https://www.linkedin.com/company/sparedevelopment">LinkedIn</a></p>
+      </div>
+    </div>
+    <footer>
+      <span class="place">San Francisco, California</span>
+      <span>&copy; 2026 Spare</span>
+    </footer>
+  </div>
+</section>
+
+<!-- HOME (keep last: it hides itself when another page is open) -->
+<section class="page home" aria-label="Home">
+  <div class="wrap">
+    <header>
+      <a class="logo" href="#" aria-label="Spare, home">
+        <svg aria-hidden="true" width="16" height="22" viewBox="0 0 48 66"><path d="M8 66 L8 24 A16 16 0 0 1 40 24 L40 66" fill="none" stroke="#1F3A2B" stroke-width="7"/></svg>
+        <span>Spare</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#investors">Investors</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <div class="content">
+      <h1>Spare is a real estate development practice.</h1>
+    </div>
+    <footer>
+      <span class="place">San Francisco, California</span>
+      <span>&copy; 2026 Spare</span>
+    </footer>
+  </div>
+</section>
+
+</main>
+<script>
+  // Give each page its own browser-tab title.
+  {
+    const titles = { about: 'About · Spare', investors: 'Investors · Spare', contact: 'Contact · Spare' };
+    const setTitle = () => { document.title = titles[location.hash.slice(1)] || 'Spare'; };
+    setTitle();
+    window.addEventListener('hashchange', setTitle);
+  }
+</script>
+</body>
+</html>
